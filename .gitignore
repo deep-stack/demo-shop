@@ -1,0 +1,9 @@
+shop.db
+__pycache__/
+.env
+.venv/
+node_modules
+test-results/
+playwright-report/
+cypress/screenshots/
+cypress/videos/
